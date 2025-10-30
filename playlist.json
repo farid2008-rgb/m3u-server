@@ -1,0 +1,23 @@
+{
+  "categories": [
+    {
+      "name": "IBI",
+      "items": [
+        {"title": "İbi 1", "url": "https://example.com/ibi1.m3u8"},
+        {"title": "İbi 2", "url": "https://example.com/ibi2.m3u8"}
+      ]
+    },
+    {
+      "name": "Rafadan Tayfa",
+      "items": [
+        {"title": "Rafadan 1", "url": "https://example.com/rafadan1.m3u8"}
+      ]
+    },
+    {
+      "name": "Doru",
+      "items": [
+        {"title": "Doru 1", "url": "https://example.com/doru1.m3u8"}
+      ]
+    }
+  ]
+}
